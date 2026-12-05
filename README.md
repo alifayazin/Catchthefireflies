@@ -28,10 +28,6 @@ PANEL_BG = (20, 30, 55)
 NET_COLOR = (225, 232, 245)
 HANDLE_COLOR = (120, 75, 30)
 
-# ---------------------------------------------------------------
-# Font. Letakkan file "BerkshireSwash-Regular.ttf" sefolder dengan script ini
-# (unduh gratis di Google Fonts). Jika tidak ada, dipakai font cadangan.
-# ---------------------------------------------------------------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FONT_PATH = os.path.join(BASE_DIR, "BerkshireSwash-Regular.ttf")
 
